@@ -1,0 +1,8 @@
+{
+  "name": "Remix የኦንላይን ቁርአን እና የዲን ትምህርት ኡስታዞች የሥራ ውል",
+  "description": "የኦንላይን ቁርአን እና የዲን ትምህርት ኡስታዞች የሥራ ውል እና የስምምነት ቅጽ - በዲጂታል መንገድ የሚሞላ እና የሚፈረምበት እንዲሁም ወደ PDF የሚቀየር።",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

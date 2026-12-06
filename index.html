@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Remix የኦንላይን ቁርአን እና የዲን ትምህርት ኡስታዞች የሥራ ውል</title>
+    <meta name="description" content="የኦንላይን ቁርአን እና የዲን ትምህርት ኡስታዞች የሥራ ውል እና የስምምነት ቅጽ - በዲጂታል መንገድ የሚሞላ እና የሚፈረምበት እንዲሁም ወደ PDF የሚቀየር።" />
+    <meta name="theme-color" content="#1B4D3E" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="አልፈውዝ ውል" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="icon" type="image/x-icon" href="/favicon.ico" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <script>
+      // Clean up stale service workers on dev preview / localhost so old cached chunks cannot cause a blank screen
+      if ('serviceWorker' in navigator && (location.hostname.includes('ais-dev-') || location.hostname === 'localhost')) {
+        navigator.serviceWorker.getRegistrations().then(function(registrations) {
+          for (var i = 0; i < registrations.length; i++) {
+            registrations[i].unregister();
+          }
+        }).catch(function() {});
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
